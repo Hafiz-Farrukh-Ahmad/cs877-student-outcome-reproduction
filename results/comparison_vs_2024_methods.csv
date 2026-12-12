@@ -1,0 +1,7 @@
+Task,Method,Macro F1,QWK
+Student Level,Your Ordinal NN,0.857,0.926
+Student Level,"OMERF-style Ordinal RF (2024, approx.)",0.812,0.896
+Student Level,"CNN-style, non-ordinal (2025, approx.)",0.679,
+Division Allotment,Your Ordinal NN,0.811,0.903
+Division Allotment,"OMERF-style Ordinal RF (2024, approx.)",0.766,0.873
+Division Allotment,"CNN-style, non-ordinal (2025, approx.)",0.661,

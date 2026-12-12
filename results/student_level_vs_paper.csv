@@ -1,0 +1,6 @@
+Model,Accuracy,Macro F1,Paper Macro F1,Diff
+Decision Tree,0.697,0.42,0.673,-0.253
+XGBoost,0.698,0.42,0.839,-0.419
+LightGBM,0.697,0.414,0.842,-0.428
+Logistic Regression,0.7,0.412,0.716,-0.304
+Random Forest,0.7,0.412,0.806,-0.394

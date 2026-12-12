@@ -1,0 +1,6 @@
+Model,Train Time (s),"Inference Time (ms, full test set)",Params (if applicable)
+Logistic Regression,1.09,2.98,108.0
+Decision Tree,0.85,4.01,
+Random Forest,79.75,1040.81,
+LightGBM,12.25,2177.43,
+XGBoost,17.74,394.65,

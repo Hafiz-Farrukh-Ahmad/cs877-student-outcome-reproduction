@@ -1,0 +1,6 @@
+Model,Train Time (s),Inference Time mean (ms),Inference Time std (ms),Params (if applicable)
+Logistic Regression,1.15,3.69,1.39,108.0
+Decision Tree,0.84,3.27,0.23,
+Random Forest,78.81,552.7,16.71,
+LightGBM,12.83,2051.54,182.19,
+XGBoost,17.39,384.09,14.78,

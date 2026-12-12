@@ -1,0 +1,9 @@
+Model,Type,Summary
+Logistic Regression,Iterative solver (lbfgs),23/2000 iterations
+Decision Tree,Single tree,Depth 3 (max allowed 3)
+Random Forest,Ensemble of trees,"300 trees, avg depth 12.0 (max allowed 12)"
+XGBoost,Gradient boosting,"300 boosting rounds, max depth 6, lr 0.1"
+LightGBM,Gradient boosting (leaf-wise),"300 boosting rounds, max depth 8, lr 0.1"
+LDA,Closed-form (eigen-decomposition),No iterative training — solved directly
+SVM (RBF),Kernel-approx. + linear solver,13/3000 iterations (Nystroem + LinearSVC)
+MLP,Neural network (epochs),"200/200 epochs, hidden layers (128, 64)"

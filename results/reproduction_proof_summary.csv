@@ -1,0 +1,7 @@
+Stage,Metric,Expected (paper),Found
+Committed CSV - class_12 vs level,Pearson r,~0.4-0.6 (implied),-0.008
+Committed CSV - Division Allotment CV,Macro F1 (LightGBM),0.826,0.241
+Committed CSV - Student Level CV,Macro F1 (LightGBM),0.842,0.415
+Fresh generator run - class distribution,4-class presence,4 classes,2 classes only
+Config-formula-corrected - class_12 vs level,Pearson r,dominant feature,0.802
+Config-formula-corrected - Student Level,Best model,LightGBM/Ordinal NN,Logistic Regression (0.994) - linear leakage
